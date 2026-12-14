@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-10</employeeCode>
+	<name>BD-1</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>01.01.3044</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>Oil</bloodType>
+	<height>0,7</height>
+	<weight>10</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>BD-1</signature>
+	<background>
+BD-1 is an adventurous BD-unit droid originally assigned to Jedi Master Eno Cordova to assist with research on the ancient Zeffo civilization. During the reign of the Galactic Empire, he partnered with Jedi Padawan Cal Kestis. Equipped with locked memory banks containing vital galaxy-wide research, BD-1 became a key ally in the effort to locate a Jedi Holocron and restore the fallen Jedi Order.
+	</background>
+	<strengths>
+Tactical Support: Carries and dispenses bacta Stim canisters to heal companions during combat.
+<br />&nbsp;&nbsp;<br />
+Hacking &amp; Slicing: Uses an upgraded Scomp link to override Imperial security doors, slice terminals, and reprogram enemy droids mid-battle.
+<br />&nbsp;&nbsp;<br />
+Environment Scanning: Rapidly scans ancient ruins, flora, fauna, and technology to extract structural data and tactical intelligence.
+<br />&nbsp;&nbsp;<br />
+Mobility &amp; Utility: Features motorized magnetic clamps for zip-line navigation, an integrated spotlight, and a compact design that lets him ride on a companion's back.
+<br />&nbsp;&nbsp;<br />
+And he is, of course, very cute.
+	</strengths>
+	<weaknesses>
+Lack of Offensive Capability: Possesses no built-in weaponry to directly fight or defend himself against enemies.
+<br />&nbsp;&nbsp;<br />
+Physical Fragility: Small, lightweight chassis leaves him vulnerable to direct physical impacts, heavy blaster fire, and mechanical damage.
+<br />&nbsp;&nbsp;<br />
+Hardware &amp; Memory Dependencies: Requires external physical upgrades to access complex systems and can suffer from encrypted or locked memory banks.
+	</weaknesses>
+</employee>

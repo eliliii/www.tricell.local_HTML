@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-14</employeeCode>
+	<name>Mr. Darcy</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>08.07.1768</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>B+</bloodType>
+	<height>1,8</height>
+	<weight>72</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Mr. Darcy</signature>
+	<background>
+Mr. Fitzwilliam Darcy is a wealthy gentleman with an income of £10,000 a year. He owns Pemberley, a large estate
+in Derbyshire, England. Mr Darcy is the eldest child of Mr. Darcy the elder and Lady Anne ( both deceased ) and
+has a younger sister, Georgiana.
+	</background>
+	<strengths>
+Born into wealth, his strenght is first and foremost being wealthy. Mr. Darcy is also very handsome and, though not
+easily noticed due to his standoffish nature, caring and generous.
+	</strengths>
+	<weaknesses>Mr. Darcy is prideful and looks down on people of lower rank. He’s also very introverted and a unneccessarily
+superficious, unfortunately.
+	</weaknesses>
+</employee>

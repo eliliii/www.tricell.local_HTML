@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-17</employeeCode>
+	<name>Dr Snuggles</name>
+	<signatureDate>24.10.2026</signatureDate>
+	<dateOfBirth>12.10.1920</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>rh-null</bloodType>
+	<height>1,6</height>
+	<weight>64</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Dr Snuggles</signature>
+	<background>
+Dr Snuggles grew up with his parents and younger sister. His father liked to repair machines and build things, which made Dr Snuggles interested in technology from an early age. His mother encouraged him to be curious and try new things, even if they did not always work as planned.
+<br />&nbsp;&nbsp;<br />
+As a young inventor, he spent a lot of time taking apart old electronics and machines to understand how they worked. Sometimes he managed to put everything back together, sometimes not. As time went by, his interest grew and he started looking for new ways to learn more about technology and how things work.
+	</background>
+	<strengths>
+	Dr Snuggles is a curious, creative and pragmatic doctor of engineering who is always willing to study and acquire knowledge about how everything is connected. His logical thinking, combined with patience and a willingness to try, is one of his strengths.<br />
+His motto is: "I haven't failed, I've just found another way not to do it."<br />
+Another strength is his personality. He is kind to everyone and gladly shares his thoughts and listens to other people's ideas, even if he doesn't agree with them. He likes complicated problems and takes every chance to write down ideas or possible solutions on a napkin or whatever else is available.<br />
+He likes to reuse parts instead of buying new stuff. Things used to be made with better quality, but nowadays everything seems to be made for consumption.
+	</strengths>
+	<weaknesses>
+SSometimes his strengths are also his weaknesses. There have been many occasions when his curiosity has put him in difficult situations. Sometimes he can be so focused on a problem that he must solve every little detail, even when there is an easy solution.<br />
+Coming up with new ideas and starting new projects is more fun than finishing old ones. Even though his motivation to work is high, he often underestimates how much time a task or project will take.
+<br />&nbsp;&nbsp;<br />
+However, one project that took longer than expected turned out to have a positive outcome. By taking the extra time to investigate and solve the problem properly, he discovered a risk that could have led to an accident. This experience showed him that sometimes taking the time to understand a problem is more important than finishing a project quickly.
+	</weaknesses>
+</employee>

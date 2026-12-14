@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-04</employeeCode>
+	<name>Tyrant Cyber</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>20.08.2000</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>O- 4142</bloodType>
+	<height>2,75</height>
+	<weight>437</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Tyrant Cyber</signature>
+	<background>
+During the final collapse of the Arklay Laboratory, an experimental T-002 unit was slated for immediate disposal. Instead of undergoing total incinerator purging, the unit was diverted to a covert underground data facility operated under a joint Umbrella-Tricell infrastructure project. The goal was to test high-density bio-data integration—using a living biological weapon as a physical host for automated network defense.
+<br />&nbsp;&nbsp;<br />
+The transformation began when researchers hardwired a experimental neural interface directly into the Tyrant's brainstem and central nervous system. Rather than remaining a passive host, the T-Virus inside the Tyrant reacted aggressively to the bio-synthetic implants. The virus did not just mutate organic tissue; it began incorporating the synthetic materials, fiber-optic cables, and server bus-nodes directly into its cellular matrix.
+	</background>
+	<strengths>
+Hydraulic Bio-Force: Combines raw T-Virus muscle mass with servo-assisted cybernetics. It can exert over 20 tons of pressure, allowing it to effortlessly lift armored vehicles, crush concrete walls, or rip server racks apart with its bare hands.
+<br />&nbsp;&nbsp;<br />
+Kinetic Impact Claws: The alloy-reinforced claws act like heavy-duty hydraulic shears, penetrating bulletproof glass, steel server vault doors, and reinforced conduit piping without resistance.
+<br />&nbsp;&nbsp;<br />
+Physical-to-Digital Breach: Uses its claws as physical bus-connectors to jack directly into fiber-optic lines and hardware backplanes, bypassing digital firewalls and compromising air-gapped systems in seconds.
+<br />&nbsp;&nbsp;<br />
+EMP &amp; Signal Suppression: Generates a localized electromagnetic disruption field from its central chest power core, blinding nearby surveillance networks, disabling drones, and scrambling wireless communications upon approach.
+<br />&nbsp;&nbsp;<br />
+Data Overload Injection: Can forcibly inject a self-replicating bio-code payload directly into hardware memory, triggering immediate physical overheating and permanent data corruption across targeted storage arrays.
+	</strengths>
+	<weaknesses>
+Core &amp; Hardware Vulnerabilities
+<br />&nbsp;&nbsp;<br />
+Exposed Power Core: The exposed cybernetic core in its chest acts as its primary power hub and cooling center. High-caliber rounds or direct physical strikes to this point cause severe power fluctuations and system instability.
+<br />&nbsp;&nbsp;<br />
+Thermal Overheating: Generating massive bio-hydraulic pressure alongside heavy data processing builds up extreme heat. Saturated fire, thermal weaponry, or forcing the unit into prolonged continuous processing can trigger an automatic system thermal shutdown.
+<br />&nbsp;&nbsp;<br />
+EMP &amp; High-Voltage Shock: While it emits a localized disruption field, a direct, high-voltage EMP attack or heavy electrical discharge disrupts its neural interface, causing temporary paralysis and hardware-software desynchronization.
+	</weaknesses>
+</employee>

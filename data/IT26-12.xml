@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-12</employeeCode>
+	<name>Phosphophyllite</name>
+	<signatureDate>23.09.2026</signatureDate>
+	<dateOfBirth>03.03.1726</dateOfBirth>
+	<sex>N/A</sex>
+	<bloodType>Zn2Fe</bloodType>
+	<height>1,73</height>
+	<weight>31</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Phos</signature>
+	<background>
+The youngest of the lustrous, they want to help their seniors even though they mostly just cause problems.
+	</background>
+	<strengths>
+Stubborn, curious, wants to help
+	</strengths>
+	<weaknesses>
+Stubborn, Headstrong, brittle
+	</weaknesses>
+</employee>

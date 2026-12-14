@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-11</employeeCode>
+	<name>Enola Holmes</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>13.07.1868</dateOfBirth>
+	<sex>F</sex>
+	<bloodType>B+</bloodType>
+	<height>1,6</height>
+	<weight>55</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Enola Holmes</signature>
+	<background>
+Enola is the younger sister of Sherlock Holmes and Mycroft Holmes.  She was raised by her mother to be a independent woman and to speak for herself in victorian times. Her mother taught her everything between martial arts and chess. When she turned 16 her mother mysteriosly disappeared, which started her journey to detective work.
+	</background>
+	<strengths>
+Enola is intelligent and observant, much like her brother Sherlock. However, she often shows a diffrent thinking style from him. She was raised to be a feminist and to think for herself and be independent. This is shown since she want to work by herself and not rely on anyone. Due to her upbringing is she a jack-of-all-trades. She possesses a strong sence of justice and cares about people, which connects to her thinking style of connecting to people and wanting to help those in need. 
+	</strengths>
+	<weaknesses>
+She is impulsive at times where she becomes focused on the goal and not the consequences of her actions. At times she also have a tendency to act immature or childish. 
+	</weaknesses>
+</employee>

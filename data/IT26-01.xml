@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-01</employeeCode>
+	<name>Edsel</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>01.11.1893</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>A</bloodType>
+	<height>1,8</height>
+	<weight>75</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Edsel</signature>
+	<background>
+The son of Henry ford, he was the CEO of Ford Motor Company 1919-1943.
+	</background>
+	<strengths>
+Intelligence.
+	</strengths>
+	<weaknesses>
+Physical weakness.
+	</weaknesses>
+</employee>

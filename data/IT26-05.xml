@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-05</employeeCode>
+	<name>Nova</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>08.09.1997</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>?</bloodType>
+	<height>1,88</height>
+	<weight>86</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Nova</signature>
+	<background>
+Richard Rider was just an ordinary, insecure high school student living in Hempstead, New York. His life changed forever when Rhomann Dey, the last surviving Centurion of the planet Xandar's elite Nova Corps, arrived on Earth.<br />
+Dey’s home planet had been vaporized by an intergalactic pirate named Zorr. Mortally wounded and seeking a worthy successor to avenge his people, Dey randomly beamed his cosmic uniform and immense powers down to Earth, striking Richard. Upon putting on the helmet, Richard was granted the collective abilities of a Nova Centurion. He initially used his newfound powers to defend Earth as "The Human Rocket," before eventually heading into deep space to fulfill his duty to rebuild Xandar.
+	</background>
+	<strengths>
+Nova's defining moment of power occurs during the comic event Annihilation. A massive wave of destructive alien warships from the Negative Zone, led by the villain Annihilus, decimates the cosmos. Xandar is utterly destroyed once again, leaving Richard Rider as the sole survivor of the entire Nova Corps.<br />
+To preserve galactic history, the Xandarian Worldmind (a sentient supercomputer housing the entire culture and knowledge of the planet) downloads itself—along with the entirety of the Nova Force—directly into Richard's mind and body. Normally, the Nova Force is shared among thousands of soldiers; channeling 100% of it makes Richard god-like but threatens to shatter his mind.<br />
+In the final battle, Nova flies straight through Annihilus's armada, confronts the galactic conqueror face-to-face, reaches down Annihilus's throat, and rips his entire digestive tract inside out, single-handedly ending a cosmic war and saving the universe.
+	</strengths>
+	<weaknesses>
+Nova's biggest weakness is not a physical substance like Kryptonite, but mental breakdown and cosmic entrapment due to the sheer volume of power he holds.<br />
+During the storyline The Thanos Imperative, a massive tear in reality called "The Fault" opens up, exposing a twisted alternate reality known as the Cancerverse—a universe where death has been eliminated and corruption rules. Thanos tries to exploit this rift to destroy the main Marvel universe.<br />
+Recognizing that he cannot defeat the entity alone, Nova sacrifices his own safety. His weakness shows when he pushes the Nova Force past its absolute limits to act as a living cage. He burns out his own lifeforce to trap himself and Thanos inside the collapsing Cancerverse. Without the Worldmind actively regulating his brain chemistry, Richard's human psyche collapses under the weight of cosmic isolation, trapping him in a hellish purgatory for years before his eventual resurrection.
+	</weaknesses>
+</employee>

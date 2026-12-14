@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+
+<personnelRegistry>
+	<employee>
+		<employeeCode></employeeCode>
+		<name></name>
+		<signatureDate></signatureDate>
+		<dateOfBirth></dateOfBirth>
+		<sex></sex>
+		<bloodType></bloodType>
+		<height></height>
+		<weight></weight>
+		<department></department>
+		<rank></rank>
+		<securityAccessLevel></securityAccessLevel>
+		<signature></signature>
+		<background></background>
+		<strengths></strengths>
+		<weaknesses></weaknesses>
+	</employee>
+		<employee>
+		<employeeCode></employeeCode>
+		<name></name>
+		<signatureDate></signatureDate>
+		<dateOfBirth></dateOfBirth>
+		<sex></sex>
+		<bloodType></bloodType>
+		<height></height>
+		<weight></weight>
+		<department></department>
+		<rank></rank>
+		<securityAccessLevel></securityAccessLevel>
+		<signature></signature>
+		<background></background>
+		<strengths></strengths>
+		<weaknesses></weaknesses>
+	</employee>
+</personnelRegistry>

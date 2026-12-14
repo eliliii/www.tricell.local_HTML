@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-09</employeeCode>
+	<name>McLovin</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>03.06.1981</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>O-</bloodType>
+	<height>1,75</height>
+	<weight>63</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>McLovin</signature>
+	<background>
+McLovin grew up as a classic high school outcast, deeply invested in video games, comic books, and tech. While
+his friends Seth and Evan are constantly anxious about their social standings, McLovin operates on his own
+frequency. He possesses a unique, misplaced optimism and frequently wears patterned button-up shirts and vests
+in an attempt to look sophisticated and mature.
+	</background>
+	<strengths>
+McLovin has an innate, dorky charisma that makes people want to hang out with him. He once effortlessly won
+over two cynical, bored police officers just by being his weird self.
+	</strengths>
+	<weaknesses>
+McLovin has no streetsmarts, He suffers from delusional confidence, genuinely believing his terrible lies will
+convince adults. His extreme social awkwardness and tragic fashion choices make him stand out for all the wrong
+reasons.
+	</weaknesses>
+</employee>

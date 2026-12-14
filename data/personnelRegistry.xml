@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<personnelRegistry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<employee>
+		<employeeCode>IT22-16</employeeCode>
+		<name>Star Lord</name>
+		<signatureDate>24.08.2022</signatureDate>
+		<dateOfBirth>04.02.1962</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>O-</bloodType>
+		<height>1,88</height>
+		<weight>79</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Peter Jason Quill</signature>
+		<background>Peter Quill was born on Earth, the son of a human mother and an alien father. Plucked from his rural home, he was thrust into a life of roguery and adventure across the stars. Now teamed up with a group called the Guardians of the Galaxy, Peter Quill has been kicking bad guy butts and saving the day under a different moniker: Star-Lord.</background>
+		<strengths>As Star-Lord, Peter Quill wears a suit that grants augmented strength and durability and the ability to travel through space. He uses an "Element Gun", a special meta-pistol capable of projecting one of the four elements (air, earth, fire and water).</strengths>
+		<weaknesses>The scene points out one of Quill's greatest weaknesses: He's emotional and a showoff. Quill's emotions and bravado constantly get the better of him in the MCU. In Guardians of the Galaxy, Quill's goofing off delays his trip to get the Power Stone, giving Korath (Djimon Hounsou) and his troops time to surround him.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT25-15</employeeCode>
+		<name>Harrier Du Bois</name>
+		<signatureDate>21.08.2025</signatureDate>
+		<dateOfBirth>09.09.1981</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>AB+</bloodType>
+		<height>1,8</height>
+		<weight>93</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Harrier Du Bois</signature>
+		<background>Officer Harrier Du Bois is a veteran investigator whose career reflects both a high degree of professional aptitude and a history of personal instability. He demonstrates strong intuitive and deductive reasoning skills, often arriving at unconventional conclusions through non-linear methods. His approach to problem-solving can be erratic, but has, at times, yielded effective and unexpected results.
+
+Du Bois's psychological profile indicates a complex personality structure. He exhibits signs of chronic stress, identity fragmentation, and substance dependency, all of which have impacted his operational reliability. Notably, he has experienced episodes of dissociation and memory loss, though he retains a remarkable capacity for critical insight and abstract reasoning when focused.
+
+Despite ongoing behavioral concerns, Officer Du Bois has shown periods of self-correction and a capacity for empathetic engagement with the public. His performance varies widely, dependent on psychological state and environmental stability.</background>
+		<strengths>1. Exceptional deductive reasoning and abstract thinking.
+
+2. Highly nuanced understanding of Human Behavior:
+
+3. Persistent Determination, even under Pressure:
+
+4. Lateral Thinking and Creativity:
+
+5. Multidisciplinary Knowledge:
+
+6. Empathy
+</strengths>
+		<weaknesses>1. Psychological Instability
+
+
+2. Substance Dependency
+
+
+3. Incosistent adherence to professional Conduct and Discipline
+
+4. Physical Fragility
+
+5. Disorganization and Procedural Lapses
+
+6. Identity Dissociation and Memory Loss
+</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-01</employeeCode>
+		<name>Edsel</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>01.11.1893</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>A</bloodType>
+		<height>1,8</height>
+		<weight>75</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Edsel</signature>
+		<background>The son of Henry ford, he was the CEO of Ford Motor Company 1919-1943.</background>
+		<strengths>Intelligence.</strengths>
+		<weaknesses>Physical weakness. </weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-02</employeeCode>
+		<name>House</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>11.06.1959</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>AB+</bloodType>
+		<height>1,88</height>
+		<weight>82</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>House</signature>
+		<background>Born to John and Blythe House, Gregory grew up moving constantly across international bases due to his father's career as a Marine Corps aviator.</background>
+		<strengths>Medical genius with brilliant diagnostic intuition.</strengths>
+		<weaknesses>Is severely limited by his toxic misanthropy, severe Vicodin addiction, and compulsive need to break rules.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-03</employeeCode>
+		<name>Lara Croft</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>14.02.1992</dateOfBirth>
+		<sex>F</sex>
+		<bloodType>AB-</bloodType>
+		<height>1,68</height>
+		<weight>60</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Lara Croft</signature>
+		<background>Lara Croft is an English archaeologist, treasure hunter and tomb raider. Born to an aristocratic family, Lara is generally disinterested in upper class society, finding it stifling and boring. She takes far more interest in delving into the secrets of the past and finding what is believed to not even exist.</background>
+		<strengths>Strong enough to bend metal.
+Strong enough to hold metal gate.
+In puzzles, she is strong enough to easily push large amounts of stone blocks in the Great Pyramid.
+Pull down Pillars with relative ease.
+Can kill ancient beings such as the Magdalena and the Deathless one.
+pushes around several stones in Egypt which would be equivalent to 27 tones</strengths>
+		<weaknesses>Can be overconfident in her abilities
+A bit cocky
+Can still be killed via normal means as she is only human.
+Isn't superhuman and can be put down with enough stabs, bullet wounds, and fatal blows.
+Lara tends to rely more on long range weaponry and her traditional bullets then CQC, preferring to shoot the enemy rather than punching or kicking them.
+In the reboot timeline, she appears to suffer from PTSD and is not the most mentally stable person, which will sometimes affect her in battle.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-04</employeeCode>
+		<name>Tyrant Cyber</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>20.08.2000</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>O- 4142</bloodType>
+		<height>2,75</height>
+		<weight>437</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Tyrant Cyber</signature>
+		<background>During the final collapse of the Arklay Laboratory, an experimental T-002 unit was slated for immediate disposal. Instead of undergoing total incinerator purging, the unit was diverted to a covert underground data facility operated under a joint Umbrella-Tricell infrastructure project. The goal was to test high-density bio-data integration—using a living biological weapon as a physical host for automated network defense.
+
+The transformation began when researchers hardwired a experimental neural interface directly into the Tyrant's brainstem and central nervous system. Rather than remaining a passive host, the T-Virus inside the Tyrant reacted aggressively to the bio-synthetic implants. The virus did not just mutate organic tissue; it began incorporating the synthetic materials, fiber-optic cables, and server bus-nodes directly into its cellular matrix.</background>
+		<strengths>Hydraulic Bio-Force: Combines raw T-Virus muscle mass with servo-assisted cybernetics. It can exert over 20 tons of pressure, allowing it to effortlessly lift armored vehicles, crush concrete walls, or rip server racks apart with its bare hands.
+
+Kinetic Impact Claws: The alloy-reinforced claws act like heavy-duty hydraulic shears, penetrating bulletproof glass, steel server vault doors, and reinforced conduit piping without resistance.
+
+Physical-to-Digital Breach: Uses its claws as physical bus-connectors to jack directly into fiber-optic lines and hardware backplanes, bypassing digital firewalls and compromising air-gapped systems in seconds.
+
+EMP &amp; Signal Suppression: Generates a localized electromagnetic disruption field from its central chest power core, blinding nearby surveillance networks, disabling drones, and scrambling wireless communications upon approach.
+
+Data Overload Injection: Can forcibly inject a self-replicating bio-code payload directly into hardware memory, triggering immediate physical overheating and permanent data corruption across targeted storage arrays.</strengths>
+		<weaknesses>Core &amp; Hardware Vulnerabilities
+
+Exposed Power Core: The exposed cybernetic core in its chest acts as its primary power hub and cooling center. High-caliber rounds or direct physical strikes to this point cause severe power fluctuations and system instability.
+
+Thermal Overheating: Generating massive bio-hydraulic pressure alongside heavy data processing builds up extreme heat. Saturated fire, thermal weaponry, or forcing the unit into prolonged continuous processing can trigger an automatic system thermal shutdown.
+
+EMP &amp; High-Voltage Shock: While it emits a localized disruption field, a direct, high-voltage EMP attack or heavy electrical discharge disrupts its neural interface, causing temporary paralysis and hardware-software desynchronization.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-05</employeeCode>
+		<name>Nova</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>08.09.1997</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>?</bloodType>
+		<height>1,88</height>
+		<weight>86</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Nova</signature>
+		<background>Richard Rider was just an ordinary, insecure high school student living in Hempstead, New York. His life changed forever when Rhomann Dey, the last surviving Centurion of the planet Xandar's elite Nova Corps, arrived on Earth.
+Dey’s home planet had been vaporized by an intergalactic pirate named Zorr. Mortally wounded and seeking a worthy successor to avenge his people, Dey randomly beamed his cosmic uniform and immense powers down to Earth, striking Richard. Upon putting on the helmet, Richard was granted the collective abilities of a Nova Centurion. He initially used his newfound powers to defend Earth as "The Human Rocket," before eventually heading into deep space to fulfill his duty to rebuild Xandar.</background>
+		<strengths>Nova's defining moment of power occurs during the comic event Annihilation. A massive wave of destructive alien warships from the Negative Zone, led by the villain Annihilus, decimates the cosmos. Xandar is utterly destroyed once again, leaving Richard Rider as the sole survivor of the entire Nova Corps.
+To preserve galactic history, the Xandarian Worldmind (a sentient supercomputer housing the entire culture and knowledge of the planet) downloads itself—along with the entirety of the Nova Force—directly into Richard's mind and body. Normally, the Nova Force is shared among thousands of soldiers; channeling 100% of it makes Richard god-like but threatens to shatter his mind.
+In the final battle, Nova flies straight through Annihilus's armada, confronts the galactic conqueror face-to-face, reaches down Annihilus's throat, and rips his entire digestive tract inside out, single-handedly ending a cosmic war and saving the universe.</strengths>
+		<weaknesses>Nova's biggest weakness is not a physical substance like Kryptonite, but mental breakdown and cosmic entrapment due to the sheer volume of power he holds.
+During the storyline The Thanos Imperative, a massive tear in reality called "The Fault" opens up, exposing a twisted alternate reality known as the Cancerverse—a universe where death has been eliminated and corruption rules. Thanos tries to exploit this rift to destroy the main Marvel universe.
+Recognizing that he cannot defeat the entity alone, Nova sacrifices his own safety. His weakness shows when he pushes the Nova Force past its absolute limits to act as a living cage. He burns out his own lifeforce to trap himself and Thanos inside the collapsing Cancerverse. Without the Worldmind actively regulating his brain chemistry, Richard's human psyche collapses under the weight of cosmic isolation, trapping him in a hellish purgatory for years before his eventual resurrection.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-06</employeeCode>
+		<name>Emet-Selch</name>
+		<signatureDate>19/08/2026</signatureDate>
+		<dateOfBirth>07.09.1489</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>Rh null</bloodType>
+		<height>1,94</height>
+		<weight>93</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Emet-Selch</signature>
+		<background>Sorcerer of Eld. One of the unsundered Ascians and member of the Convocation of Fourteen. Keeper of the Underworld. Founder and first Emperor of the Garlean empire. 
+
+Summoned forth Zodiark to halt the Final Days. Zodiark was rended by Hydaelyn, who was summoned as a counter to the countless upcoming sacrifices made to Zodiark, and the world was sundered into 14 shards/reflections.
+
+After the Sundering, Emet-Selch devoted himself to restoring the old world, no matter the cost.</background>
+		<strengths>Soul sight, the ability to see past the physical form of someone.
+Patient and composed, especially during crises.
+Political and diplomatic expert.
+Exceptional leadership skills.
+Never leaves problems unsolved.
+Large-scale entity creation and management.</strengths>
+		<weaknesses>Arrogant and condescending.
+Emotionally repressed and full of despair.
+Control freak, cannot delegate any work.
+Terrible work-life balance, will spend eternity on a project working non-stop.
+Bad at receiving feedback, is always right even when you prove him wrong.
+Letting go of the past, will spend a lifetime trying to undo what’s lost.
+Tempered by Zodiark, will go against his own personal judgement for the “greater good”.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-07</employeeCode>
+		<name>Chad</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>20.08.1987</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>Rh null</bloodType>
+		<height>1,93</height>
+		<weight>97</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Chad</signature>
+		<background>Flambae's past is not well known, except for the fact that he was born under the name Chad in Herat, Afghanistan on August 20th, 1987.He has also made mention of his father being the one who got him into arson, as well as him having a niece.</background>
+		<strengths>Pyrokinesis: Flambae can control fire and flame
+Flame Invulnerability
+Superhuman Strength
+Superhuman Durability
+
+</strengths>
+		<weaknesses>Impaired Hand Dexterity
+Hair Flammability Hazard
+High Ego and Short Fuse</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-08</employeeCode>
+		<name>Lucifer</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>13.09.1988</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>AB-</bloodType>
+		<height>1,92</height>
+		<weight>86</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Lucifer Morningstar</signature>
+		<background>Originally God's favorite archangel Samael, Lucifer rebelled against his father and was cast down to rule Hell for
+eons as punishment. Bored and bitter, he abandoned his throne for a permanent vacation in Los Angeles, opening
+the nightclub Lux and working as an LAPD consultant.</background>
+		<strengths>He possesses immense superhuman strength, total immunity to human weapons, and divine wings that allow him
+to fly between realms. He can hypnotize people into confessing their deepest desires, has an irresistible charm,
+and holds a strict code never to tell a lie.</strengths>
+		<weaknesses>He becomes completely vulnerable and physically human whenever detective Chloe Decker is near, meaning he
+can bleed and die from normal wounds. His angelic body physically changes based on his own subconscious guilt,
+and he remains susceptible to ancient weapons forged in Hell.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-09</employeeCode>
+		<name>McLovin</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>03.06.1981</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>O-</bloodType>
+		<height>1,75</height>
+		<weight>63</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>McLovin</signature>
+		<background>McLovin grew up as a classic high school outcast, deeply invested in video games, comic books, and tech. While
+his friends Seth and Evan are constantly anxious about their social standings, McLovin operates on his own
+frequency. He possesses a unique, misplaced optimism and frequently wears patterned button-up shirts and vests
+in an attempt to look sophisticated and mature.</background>
+		<strengths>McLovin has an innate, dorky charisma that makes people want to hang out with him. He once effortlessly won
+over two cynical, bored police officers just by being his weird self.</strengths>
+		<weaknesses>McLovin has no streetsmarts, He suffers from delusional confidence, genuinely believing his terrible lies will
+convince adults. His extreme social awkwardness and tragic fashion choices make him stand out for all the wrong
+reasons.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-10</employeeCode>
+		<name>BD-1</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>01.01.3044</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>Oil</bloodType>
+		<height>0,7</height>
+		<weight>10</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>BD-1</signature>
+		<background>BD-1 is an adventurous BD-unit droid originally assigned to Jedi Master Eno Cordova to assist with research on the ancient Zeffo civilization. During the reign of the Galactic Empire, he partnered with Jedi Padawan Cal Kestis. Equipped with locked memory banks containing vital galaxy-wide research, BD-1 became a key ally in the effort to locate a Jedi Holocron and restore the fallen Jedi Order.</background>
+		<strengths>Tactical Support: Carries and dispenses bacta Stim canisters to heal companions during combat.
+
+Hacking &amp; Slicing: Uses an upgraded Scomp link to override Imperial security doors, slice terminals, and reprogram enemy droids mid-battle.
+
+Environment Scanning: Rapidly scans ancient ruins, flora, fauna, and technology to extract structural data and tactical intelligence.
+
+Mobility &amp; Utility: Features motorized magnetic clamps for zip-line navigation, an integrated spotlight, and a compact design that lets him ride on a companion's back.
+
+And he is, of course, very cute.</strengths>
+		<weaknesses>Lack of Offensive Capability: Possesses no built-in weaponry to directly fight or defend himself against enemies.
+
+Physical Fragility: Small, lightweight chassis leaves him vulnerable to direct physical impacts, heavy blaster fire, and mechanical damage.
+
+Hardware &amp; Memory Dependencies: Requires external physical upgrades to access complex systems and can suffer from encrypted or locked memory banks.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-11</employeeCode>
+		<name>Enola Holmes</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>13.07.1868</dateOfBirth>
+		<sex>F</sex>
+		<bloodType>B+</bloodType>
+		<height>1,6</height>
+		<weight>55</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Enola Holmes</signature>
+		<background>Enola is the younger sister of Sherlock Holmes and Mycroft Holmes.  She was raised by her mother to be a independent woman and to speak for herself in victorian times. Her mother taught her everything between martial arts and chess. When she turned 16 her mother mysteriosly disappeared, which started her journey to detective work.</background>
+		<strengths>Enola is intelligent and observant, much like her brother Sherlock. However, she often shows a diffrent thinking style from him. She was raised to be a feminist and to think for herself and be independent. This is shown since she want to work by herself and not rely on anyone. Due to her upbringing is she a jack-of-all-trades. She possesses a strong sence of justice and cares about people, which connects to her thinking style of connecting to people and wanting to help those in need. 
+
+</strengths>
+		<weaknesses>She is impulsive at times where she becomes focused on the goal and not the consequences of her actions. At times she also have a tendency to act immature or childish. 
+
+</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-12</employeeCode>
+		<name>Phosphophyllite</name>
+		<signatureDate>23.09.2026</signatureDate>
+		<dateOfBirth>03.03.1726</dateOfBirth>
+		<sex>N/A</sex>
+		<bloodType>Zn2Fe</bloodType>
+		<height>1,73</height>
+		<weight>31</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Phos</signature>
+		<background>The youngest of the lustrous, they want to help their seniors even though they mostly just cause problems.</background>
+		<strengths>Stubborn, curious, wants to help</strengths>
+		<weaknesses>Stubborn, Headstrong, brittle</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-13</employeeCode>
+		<name>Silverhand</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>16.11.1988</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>O-</bloodType>
+		<height>1,78</height>
+		<weight>78</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Johnny Silverhand</signature>
+		<background>Johnny Silverhand, born Robert John Linder, is a former corporate soldier turned rockstar and later activist, or terrorist, depending on point of view. As a soldier in the frontlines of corpo-wars he became disillusioned with the prevailing systems and deserted. He later turned to music and political activism as frontman of the punk rock group "Samurai".
+
+In a suicidal attack on the headquarters of his bitter enemy, the "Arasaka" megacorporation, he planted a nuclear device which caused the destruction of the city center of Night City and hundreds of thousands of deaths. Some say Silverhand single-handedly led the activist group that entered the Arasaka skyscraper. Some say the attack was orchestrated by Arasaka's rival, the "Militech" megacorporation. Everyone says Silverhand died in the blast but secretly he was captured by Arasaka and turned into a test subject of their latest experimental technology, where his entire mind was copied and digitized. While his body has been dead for many years his conciousness lives on in the digital world.</background>
+		<strengths>Charisma. Combat training and experience. A ruthless desire to get his way.</strengths>
+		<weaknesses>Idealism. Stubborn beyond a fault. Corrupted and hallucinated memories.</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-14</employeeCode>
+		<name>Mr. Darcy</name>
+		<signatureDate>19.08.2026</signatureDate>
+		<dateOfBirth>08.07.1768</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>B+</bloodType>
+		<height>1,8</height>
+		<weight>72</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Mr. Darcy</signature>
+		<background>Mr. Fitzwilliam Darcy is a wealthy gentleman with an income of £10,000 a year. He owns Pemberley, a large estate
+in Derbyshire, England. Mr Darcy is the eldest child of Mr. Darcy the elder and Lady Anne ( both deceased ) and
+has a younger sister, Georgiana.</background>
+		<strengths>Born into wealth, his strenght is first and foremost being wealthy. Mr. Darcy is also very handsome and, though not
+easily noticed due to his standoffish nature, caring and generous.
+</strengths>
+		<weaknesses>Mr. Darcy is prideful and looks down on people of lower rank. He’s also very introverted and a unneccessarily
+superficious, unfortunately.
+
+</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-17</employeeCode>
+		<name>Dr Snuggles</name>
+		<signatureDate>24.10.2026</signatureDate>
+		<dateOfBirth>12.10.1920</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>rh-null</bloodType>
+		<height>1,6</height>
+		<weight>64</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Dr Snuggles</signature>
+		<background>Dr Snuggles grew up with his parents and younger sister. His father liked to repair machines and build things, which made Dr Snuggles interested in technology from an early age. His mother encouraged him to be curious and try new things, even if they did not always work as planned.
+
+As a young inventor, he spent a lot of time taking apart old electronics and machines to understand how they worked. Sometimes he managed to put everything back together, sometimes not. As time went by, his interest grew and he started looking for new ways to learn more about technology and how things work.
+</background>
+		<strengths>Dr Snuggles is a curious, creative and pragmatic doctor of engineering who is always willing to study and acquire knowledge about how everything is connected. His logical thinking, combined with patience and a willingness to try, is one of his strengths.
+His motto is: "I haven't failed, I've just found another way not to do it."
+Another strength is his personality. He is kind to everyone and gladly shares his thoughts and listens to other people's ideas, even if he doesn't agree with them. He likes complicated problems and takes every chance to write down ideas or possible solutions on a napkin or whatever else is available.
+He likes to reuse parts instead of buying new stuff. Things used to be made with better quality, but nowadays everything seems to be made for consumption.
+
+</strengths>
+		<weaknesses>SSometimes his strengths are also his weaknesses. There have been many occasions when his curiosity has put him in difficult situations. Sometimes he can be so focused on a problem that he must solve every little detail, even when there is an easy solution.
+Coming up with new ideas and starting new projects is more fun than finishing old ones. Even though his motivation to work is high, he often underestimates how much time a task or project will take.
+
+However, one project that took longer than expected turned out to have a positive outcome. By taking the extra time to investigate and solve the problem properly, he discovered a risk that could have led to an accident. This experience showed him that sometimes taking the time to understand a problem is more important than finishing a project quickly.
+</weaknesses>
+	</employee>
+	<employee>
+		<employeeCode>IT26-18</employeeCode>
+		<name>MRVN / Pathfinder</name>
+		<signatureDate>25.10.2026</signatureDate>
+		<dateOfBirth>04.02.2658</dateOfBirth>
+		<sex>M</sex>
+		<bloodType>Branthium</bloodType>
+		<height>1,88</height>
+		<weight>425</weight>
+		<department>Medical Data Department</department>
+		<rank>Junior Data Analyst</rank>
+		<securityAccessLevel>C</securityAccessLevel>
+		<signature>Mobile Robotic Versatile Entity</signature>
+		<background>
+I was built decades ago on Psamathe to solve a massive energy crisis by safely refining a rare element called branthium! I worked alongside a wonderful group of creators on Project Iris. 
+
+Unfortunately, a mean lady named Dr. Reid tried to steal our hard work, so I had to self-destruct our facility to save the Outlands. I turned off for a very long time and woke up with no memory of who I was. I worked hard as a window washer, a forklift driver, a chef, and a weather reporter before my best friend Mirage told me to join the Apex Games! 
+
+Now I look for my creator and my robot son while making new friends everywhere I go!</background>
+		<strengths>
+- Mobility &amp; Reconnaissance: Equipped with a high-velocity, dual-charge pneumatic grappling hook and a long-range tactical zipline gun that helps my team traverse terrain incredibly fast!
+
+- Advanced Computations: I have internal subroutines that can instantly scan Care Packages and Survey Consoles to map out safe zones and predict future drop coordinates.
+
+- Incredible Resilience: Built with heavy-duty heat shielding and industrial frame components capable of withstanding extreme environmental hazards and a strike force capacity of 1450 PSI.
+
+- Unmatched Optimism: I am always happy, highly cooperative, and excellent at keeping workplace morale high! High fives for everyone!</strengths>
+		<weaknesses>
+- Naivety: I sometimes trust people a little bit too much, even when they turn out to be villainous simulacrums or deceptive mercenaries.
+
+- Extreme Weight: Weighing 425 kg means I am not very good at riding lightweight elevators or stepping lightly on fragile floors.
+
+- Memory Fragmentation: Due to severe database damage sustained during a laboratory explosion, my long-term memory blocks can occasionally be completely blank or corrupted.</weaknesses>
+	</employee>
+</personnelRegistry>

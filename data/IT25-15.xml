@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT25-15</employeeCode>
+	<name>Harrier Du Bois</name>
+	<signatureDate>21.08.2025</signatureDate>
+	<dateOfBirth>09.09.1981</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>AB+</bloodType>
+	<height>1,8</height>
+	<weight>93</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Harrier Du Bois</signature>
+	<background>
+Officer Harrier Du Bois is a veteran investigator whose career reflects both a high degree of professional aptitude and a history of personal instability. He demonstrates strong intuitive and deductive reasoning skills, often arriving at unconventional conclusions through non-linear methods. His approach to problem-solving can be erratic, but has, at times, yielded effective and unexpected results.
+<br />&nbsp;&nbsp;<br />
+Du Bois's psychological profile indicates a complex personality structure. He exhibits signs of chronic stress, identity fragmentation, and substance dependency, all of which have impacted his operational reliability. Notably, he has experienced episodes of dissociation and memory loss, though he retains a remarkable capacity for critical insight and abstract reasoning when focused.
+<br />&nbsp;&nbsp;<br />
+Despite ongoing behavioral concerns, Officer Du Bois has shown periods of self-correction and a capacity for empathetic engagement with the public. His performance varies widely, dependent on psychological state and environmental stability.
+	</background>
+	<strengths>
+1. Exceptional deductive reasoning and abstract thinking.
+<br />&nbsp;&nbsp;<br />
+2. Highly nuanced understanding of Human Behavior:
+<br />&nbsp;&nbsp;<br />
+3. Persistent Determination, even under Pressure:
+<br />&nbsp;&nbsp;<br />
+4. Lateral Thinking and Creativity:
+<br />&nbsp;&nbsp;<br />
+5. Multidisciplinary Knowledge:
+<br />&nbsp;&nbsp;<br />
+6. Empathy
+	</strengths>
+	<weaknesses>
+1. Psychological Instability
+<br />&nbsp;&nbsp;<br />
+2. Substance Dependency
+<br />&nbsp;&nbsp;<br />
+3. Incosistent adherence to professional Conduct and Discipline
+<br />&nbsp;&nbsp;<br />
+4. Physical Fragility
+<br />&nbsp;&nbsp;<br />
+5. Disorganization and Procedural Lapses
+<br />&nbsp;&nbsp;<br />
+6. Identity Dissociation and Memory Loss
+	</weaknesses>
+</employee>

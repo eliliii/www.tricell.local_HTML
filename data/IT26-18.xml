@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-18</employeeCode>
+	<name>MRVN / Pathfinder</name>
+	<signatureDate>25.10.2026</signatureDate>
+	<dateOfBirth>04.02.2658</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>Branthium</bloodType>
+	<height>1,88</height>
+	<weight>425</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Mobile Robotic Versatile Entity</signature>
+	<background>
+I was built decades ago on Psamathe to solve a massive energy crisis by safely refining a rare element called branthium! I worked alongside a wonderful group of creators on Project Iris. 
+<br />&nbsp;&nbsp;<br />
+Unfortunately, a mean lady named Dr. Reid tried to steal our hard work, so I had to self-destruct our facility to save the Outlands. I turned off for a very long time and woke up with no memory of who I was. I worked hard as a window washer, a forklift driver, a chef, and a weather reporter before my best friend Mirage told me to join the Apex Games! 
+<br />&nbsp;&nbsp;<br />
+Now I look for my creator and my robot son while making new friends everywhere I go!
+	</background>
+	<strengths>
+- Mobility &amp; Reconnaissance: Equipped with a high-velocity, dual-charge pneumatic grappling hook and a long-range tactical zipline gun that helps my team traverse terrain incredibly fast!
+<br />&nbsp;&nbsp;<br />
+- Advanced Computations: I have internal subroutines that can instantly scan Care Packages and Survey Consoles to map out safe zones and predict future drop coordinates.
+<br />&nbsp;&nbsp;<br />
+- Incredible Resilience: Built with heavy-duty heat shielding and industrial frame components capable of withstanding extreme environmental hazards and a strike force capacity of 1450 PSI.
+<br />&nbsp;&nbsp;<br />
+- Unmatched Optimism: I am always happy, highly cooperative, and excellent at keeping workplace morale high! High fives for everyone!
+	</strengths>
+	<weaknesses>
+- Naivety: I sometimes trust people a little bit too much, even when they turn out to be villainous simulacrums or deceptive mercenaries.
+<br />&nbsp;&nbsp;<br />
+- Extreme Weight: Weighing 425 kg means I am not very good at riding lightweight elevators or stepping lightly on fragile floors.
+<br />&nbsp;&nbsp;<br />
+- Memory Fragmentation: Due to severe database damage sustained during a laboratory explosion, my long-term memory blocks can occasionally be completely blank or corrupted.
+	</weaknesses>
+</employee>

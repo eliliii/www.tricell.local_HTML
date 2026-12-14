@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-08</employeeCode>
+	<name>Lucifer</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>13.09.1988</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>AB-</bloodType>
+	<height>1,92</height>
+	<weight>86</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Lucifer Morningstar</signature>
+	<background>
+Originally God's favorite archangel Samael, Lucifer rebelled against his father and was cast down to rule Hell for
+eons as punishment. Bored and bitter, he abandoned his throne for a permanent vacation in Los Angeles, opening
+the nightclub Lux and working as an LAPD consultant.
+	</background>
+	<strengths>
+He possesses immense superhuman strength, total immunity to human weapons, and divine wings that allow him
+to fly between realms. He can hypnotize people into confessing their deepest desires, has an irresistible charm,
+and holds a strict code never to tell a lie.
+	</strengths>
+	<weaknesses>
+He becomes completely vulnerable and physically human whenever detective Chloe Decker is near, meaning he
+can bleed and die from normal wounds. His angelic body physically changes based on his own subconscious guilt,
+and he remains susceptible to ancient weapons forged in Hell.
+</weaknesses>
+	</employee>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-07</employeeCode>
+	<name>Chad</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>20.08.1987</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>Rh null</bloodType>
+	<height>1,93</height>
+	<weight>97</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Chad</signature>
+	<background>
+Flambae's past is not well known, except for the fact that he was born under the name Chad in Herat, Afghanistan on August 20th, 1987.He has also made mention of his father being the one who got him into arson, as well as him having a niece.
+	</background>
+	<strengths>
+Pyrokinesis: Flambae can control fire and flame<br />
+Flame Invulnerability<br />
+Superhuman Strength<br />
+Superhuman Durability<br />
+	</strengths>
+	<weaknesses>
+Impaired Hand Dexterity<br />
+Hair Flammability Hazard<br />
+High Ego and Short Fuse
+	</weaknesses>
+</employee>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-13</employeeCode>
+	<name>Silverhand</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>16.11.1988</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>O-</bloodType>
+	<height>1,78</height>
+	<weight>78</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>Johnny Silverhand</signature>
+	<background>
+Johnny Silverhand, born Robert John Linder, is a former corporate soldier turned rockstar and later activist, or terrorist, depending on point of view. As a soldier in the frontlines of corpo-wars he became disillusioned with the prevailing systems and deserted. He later turned to music and political activism as frontman of the punk rock group "Samurai".
+<br />&nbsp;&nbsp;<br />
+In a suicidal attack on the headquarters of his bitter enemy, the "Arasaka" megacorporation, he planted a nuclear device which caused the destruction of the city center of Night City and hundreds of thousands of deaths. Some say Silverhand single-handedly led the activist group that entered the Arasaka skyscraper. Some say the attack was orchestrated by Arasaka's rival, the "Militech" megacorporation. Everyone says Silverhand died in the blast but secretly he was captured by Arasaka and turned into a test subject of their latest experimental technology, where his entire mind was copied and digitized. While his body has been dead for many years his conciousness lives on in the digital world.
+	</background>
+	<strengths>
+Charisma. Combat training and experience. A ruthless desire to get his way.
+	</strengths>
+	<weaknesses>
+Idealism. Stubborn beyond a fault. Corrupted and hallucinated memories.
+	</weaknesses>
+</employee>

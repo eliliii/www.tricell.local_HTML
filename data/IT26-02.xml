@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<!DOCTYPE personnelRegistry SYSTEM "employee.dtd">
+
+<?xml-stylesheet type="text/xsl" href="employee.xsl" ?>
+<employee>
+	<employeeCode>IT26-02</employeeCode>
+	<name>House</name>
+	<signatureDate>19.08.2026</signatureDate>
+	<dateOfBirth>11.06.1959</dateOfBirth>
+	<sex>M</sex>
+	<bloodType>AB+</bloodType>
+	<height>1,88</height>
+	<weight>82</weight>
+	<department>Medical Data Department</department>
+	<rank>Junior Data Analyst</rank>
+	<securityAccessLevel>C</securityAccessLevel>
+	<signature>House</signature>
+	<background>
+Born to John and Blythe House, Gregory grew up moving constantly across international bases due to his father's career as a Marine Corps aviator.
+	</background>
+	<strengths>
+Medical genius with brilliant diagnostic intuition.
+	</strengths>
+	<weaknesses>
+Is severely limited by his toxic misanthropy, severe Vicodin addiction, and compulsive need to break rules.
+	</weaknesses>
+</employee>
