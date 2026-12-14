@@ -1,0 +1,286 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>Tricell Laboratories Inc.</title>
+
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/leftmenu.css">
+
+<style type="text/css">
+#table {
+	display: table;
+	width: 716px;
+	font-size: 12px;
+	font-family: Arial, Verdana, Geneva, Helevetica, sans-serif;
+	color: #000000;
+}
+#table-header {
+	display: table-header-group;
+}
+.table-header-cell-light, .table-header-cell-dark {
+	display: table-cell;
+	height: 30px;
+	border: 1px solid;
+	border-color: #000000;
+	border-collapse: collapse;
+	vertical-align: middle;
+	font-weight: bold;
+}
+.table-header-cell-light {
+	background-color: #b0dfdf;
+	text-align: center;
+}
+.table-header-cell-dark {
+	background-color: #548d8d;
+	text-align: left;
+	padding: 5px;
+	color: #ffffff;
+	font-size: 16px;
+}
+#table-body {
+	display: table-row-group;
+}
+.resp-table-row {
+	display: table-row;
+}
+.table-body-cell, .table-body-cell-bigger {
+	display: table-cell;
+	height: 20px;
+	border: 1px solid;
+	border-color: #000000;
+	border-collapse: collapse;
+	text-align: center;
+	vertical-align: middle;
+}
+.table-body-cell-bigger {
+	padding: 5px;
+	background-color: #cccccc;
+	text-align: left;
+	font-weight: bold;
+	font-size: 16px;
+	color: #ffffff;
+}
+</style>
+
+<script language="JavaScript" type="text/javascript" src="scripts/leftmenu.js"></script>
+<script language="JavaScript" type="text/javascript">
+function loadXMLDoc() {
+	var xmlhttp = new XMLHttpRequest();
+	xmlhttp.onload = function() {
+		buildTable(this);
+	};
+	xmlhttp.open("GET", "data/personnelRegistry.xml", true);
+	xmlhttp.send();
+}
+
+function buildTable(xml) {
+	var xmlDoc = xml.responseXML;
+	var element = xmlDoc.getElementsByTagName("employee");
+
+	var HTMLtxt = 
+			"<div id='table-header'>"+
+				"<div class='table-header-cell-light'style='width: 130px'>EMPOLYEE CODE<\/div>"+
+				"<div class='table-header-cell-dark'style='width: 210px'>NAME<\/div>"+
+				"<div class='table-header-cell-light'style='width: 130px'>SIGNATURE DATE<\/div>"+
+				"<div class='table-header-cell-light'style='width: 130px'>RANK<\/div>"+
+				"<div class='table-header-cell-light'style='width: 116px'>ACCESS LEVEL<\/div>"+
+			"<\/div>"+
+			"<div id='table-body'>";
+
+	for (var i = 0; i < element.length; i++) {
+		HTMLtxt += "<div class='resp-table-row'>";
+
+		var employeecode = xmlDoc.getElementsByTagName("employeeCode");
+		HTMLtxt += "<div class='table-body-cell' >" + employeecode[i].childNodes[0].nodeValue + "<\/div>";
+
+		var name = xmlDoc.getElementsByTagName("name");
+		HTMLtxt += "<div class='table-body-cell-bigger'><a href='personnel_registry_employee.html?id=" + i +"'>" + name[i].childNodes[0].nodeValue + "<\/a><\/div>";
+
+		var signaturedate = xmlDoc.getElementsByTagName("signatureDate");
+		HTMLtxt += "<div class='table-body-cell'> " + signaturedate[i].childNodes[0].nodeValue + "<\/div>";
+		
+		var rank = xmlDoc.getElementsByTagName("rank");
+		HTMLtxt += "<div class='table-body-cell'>" + rank[i].childNodes[0].nodeValue + "<\/div>";
+		
+		var securityaccesslevel = xmlDoc.getElementsByTagName("securityAccessLevel");
+		HTMLtxt += "<div class='table-body-cell'><big><big><b>" + securityaccesslevel[i].childNodes[0].nodeValue + "<\/b><\/big><\/big><\/div>";
+		
+		HTMLtxt += "<\/div>";
+  	}
+
+	HTMLtxt += "<\/div>";
+	document.getElementById("table").innerHTML = HTMLtxt;
+}
+</script>
+</head>
+
+<body onload="loadXMLDoc()">
+<!--================== LEFT-MENU START ==================-->
+<div id="leftsidebar" class="sidebar">
+	<a href="javascript:void(0)" class="closemenubutton" onclick="closeMenu()">×</a>
+	<b><a href="company_presentation.html">Company Presentation</a></b>
+	<a href="pharmaceutical_research.html">1. Pharmaceutical Research</a>
+	<a href="natural_resources.html">2. Natural Resources</a>
+	<a href="shipping.html">3. Shipping</a>
+	<br><br>
+	<b><a href="history.html">History</a></b>
+	<br><br>
+	<b><a href="headquarters.html">Headquarters</a></b>
+	<a href="board_of_directors.html">Board of Directors</a>
+	<a href="internations_suppliers.html">International Suppliers</a>
+	<a href="kijuju_laboratory.html">Kijuju Laboratory</a>
+	<a href="mariehamn_data_lab.html">Mariehamn Data Lab</a>
+	<br><br>
+	<b><a href="personnel_registry.html">Personnel Registry</a></b>
+</div>
+<!--================== LEFT-MENU END ==================-->
+
+<!--================== HEADER START ==================-->
+<div id="menubuttoncontainer">
+	<button class="openmenubutton" onClick="openMenu()">Sitemap</button>
+</div>
+
+<div id="headercontainer">
+
+	<!-- Headerleft start -->
+	<div id="headerleft">
+		<img id="headerlogo" src="images/logo.gif" alt="Tricell Laboratories">
+	</div>
+	<!-- Headerleft start -->
+
+	<!-- Headermiddle start -->
+	<div id="headermiddle">
+		<table>
+		 <tr>
+		  <td class="socialicon"><a href="http://www.facebook.com"><img src="images/social_fb.gif" alt="Facebook"></a></td>
+		  <td class="socialicon"><a href="http://www.instagram.com"><img src="images/social_insta.gif" alt="Instagram"></a></td>
+		  <td class="socialicon"><a href="http://www.twitter.com"><img src="images/social_twitter.gif" alt="Twitter"></a></td>
+		  <td class="socialicon"><a href="http://www.youtube.com"><img src="images/social_youtube.gif" alt="Youtube"></a></td>
+		  <td class="socialicon"><a href="http://www.pinterest.com"><img src="images/social_pin.gif" alt="Pinterest"></a></td>
+		  <td class="socialicon"><a href="http://www.snapchat.com"><img src="images/social_snap.gif" alt="Snapchat"></a></td>
+		 </tr>
+	 	</table>
+	</div>
+	<!-- Headermiddle end -->
+
+	<!-- Headerright start -->
+	<div id="headerright">
+		<table>
+		 <tr>
+		  <td colspan="2" height="20" align="center" valign="top"><font class="contactheading">TRICELL LABORATORIES</font></td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_phone.gif" alt="Phone"></td>
+		  <td class="contactinfo">+321 (555)-123 456</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_fax.gif" alt="Fax"></td>
+		  <td class="contactinfo">+321 (555)-654 321</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_mail.gif" alt="Email"></td>
+		  <td class="contactinfo">info@tricell.lab</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_web.gif" alt="Website"></td>
+		  <td class="contactinfo">www.tricell.lab</td>
+		 </tr>
+		</table>
+	</div>
+	<!-- Headerright end -->
+
+</div>
+<!--================== HEADER END ==================-->
+
+<!--================== MENU START ==================-->
+ <div id="menucontainerback">
+
+	<!-- Menu item 0 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><a href="index.html"><img src="images/menu_back.png" alt="Back"></a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 0 end -->
+
+	<!-- Menu item 1 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_company.png" alt="Company Presentation"></td>
+	   <td class="menutext"><a href="company_presentation.html">Company Presentation</a></td>
+	  </tr>
+	 </table>
+
+		 <div class="menudropitem">
+		  <table>
+		   <tr><td class="menudroptext"><a href="pharmaseutical_research.html">1. Pharmaseutical Research</a></td></tr>
+		   <tr><td class="menudroptext"><a href="natural_resources.html">2. Natural Resources</a></td></tr>
+		   <tr><td class="menudroptext"><a href="shipping.html">3. Shipping</a></td></tr>
+		  </table>
+		 </div>
+	</div>
+	<!-- Menu item 1 end -->
+
+	<!-- Menu item 2 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_history.png" alt="History"></td>
+	   <td class="menutext"><a href="history.html">History</a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 2 end -->
+
+	<!-- Menu item 3 start -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="menuicon"><img src="images/menu_board.png" alt="Board of Directors"></td>
+	  <td class="menutext"><a href="headquarters.html">Headquarters</a></td>
+	 </tr>
+	</table>
+
+		 <div class="menudropitem">
+		  <table>
+		   <tr><td class="menudroptext"><a href="board_of_directors.html">Board of Directors</a></td></tr>
+		   <tr><td class="menudroptext"><a href="international_suppliers.html">International Suppliers</a></td></tr>
+		   <tr><td class="menudroptext"><a href="kijuju_laboratory.html">Kijuju Laboratory</a></td></tr>
+		   <tr><td class="menudroptext"><a href="mariehamn_data_lab.html">Mariehamn Data Lab</a></td></tr>
+		  </table>
+		 </div>
+	</div>
+	<!-- Menu item 3 end -->
+
+	<!-- Menu item 4 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_personnel.png" alt="Personnel Registry"></td>
+	   <td class="menutext"><a href="personnel_registry.html">Personnel Registry</a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 4 end -->
+
+</div>
+
+<div style="clear: both;"></div>
+<!--================== MENU END ==================-->
+
+<!--================== INFO START ==================-->
+<div class="infodiv">
+
+<h1>Personnel Registry</h1>
+
+<div id="table"></div>
+
+</div>
+<!--================== INFO END ==================-->
+
+</body>
+</html>

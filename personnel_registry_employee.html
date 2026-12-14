@@ -1,0 +1,455 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>Tricell Laboratories Inc.</title>
+
+<link rel="stylesheet" href="css/index.css">
+<link rel="stylesheet" href="css/leftmenu.css">
+<style type="text/css">
+#photocol {
+	width: 166px;
+	padding: 0px;
+	border: 0px solid;
+}
+#photobox {
+	width: 164px;
+	padding: 0px;
+	border: 1px solid;
+	border-color: #000000;
+}
+#employeecode {
+	width: 164px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #c5f7ff;
+	text-align: center;
+	color: #686868;
+	font-weight: bold;
+}
+#securitylevel {
+	width: 166px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	background-color: #70b8c3;
+	text-align: center;
+	color: #000000;
+	font-weight: bold;
+}
+.tablespacer {
+	height: 10px;
+}
+td.variablecol {
+	width: 135px;
+	height: 30px;
+	vertical-align: center;
+	text-align: right;
+	color: #686868;
+	font-size: 14px;
+	font-weight: bold;
+}
+td.valuecol {
+	width:245px;
+	height: 29px;
+	vertical-align: center;
+	text-align: left;
+	font-size: 16px;
+	font-weight: bold;
+}
+.blackline {
+	height: 1px;
+	background-color: #000000;
+}
+</style>
+
+<script language="JavaScript" type="text/javascript" src="scripts/leftmenu.js"></script>
+
+<script language="JavaScript" type="text/javascript">
+function getQueryVariable(variable) {
+	var query = window.location.search.substring(1);
+	var vars = query.split("&");
+
+	for(var i = 0; i < vars.length; i++) {
+		var pair = vars[i].split("=");
+		if(pair[0] == variable) return pair[1];
+	}
+	return false;
+}
+var id = decodeURI(getQueryVariable("id"));
+if(id == "" || id == false) id = 0;
+
+function loadXMLDoc(XMLDocument) {
+	var xmlhttp = new XMLHttpRequest();
+	xmlhttp.onload = function() {
+		getXMLData(this);
+	}
+	xmlhttp.open("GET", XMLDocument, true);
+	xmlhttp.send();
+}
+
+function getXMLData(xml) {
+	var xmlDoc = xml.responseXML;
+
+	var employeecode_obj = xmlDoc.getElementsByTagName("employeeCode");
+	var employeecode = employeecode_obj[id].childNodes[0].nodeValue;
+	var employeefile = "data/" + employeecode + ".xml";
+
+	var name_obj = xmlDoc.getElementsByTagName("name");
+	var name = name_obj[id].childNodes[0].nodeValue;
+	var photo = "photos/" + employeecode + ".jpg";
+
+	var dateOfBirth = xmlDoc.getElementsByTagName("dateOfBirth")[id].childNodes[0].nodeValue;
+	var sex = xmlDoc.getElementsByTagName("sex")[id].childNodes[0].nodeValue;
+	var bloodType = xmlDoc.getElementsByTagName("bloodType")[id].childNodes[0].nodeValue;
+	var height = xmlDoc.getElementsByTagName("height")[id].childNodes[0].nodeValue;
+	var weight = xmlDoc.getElementsByTagName("weight")[id].childNodes[0].nodeValue;
+	var department = xmlDoc.getElementsByTagName("department")[id].childNodes[0].nodeValue;
+	var rank = xmlDoc.getElementsByTagName("rank")[id].childNodes[0].nodeValue;
+	var securityAccessLevel = xmlDoc.getElementsByTagName("securityAccessLevel")[id].childNodes[0].nodeValue;
+
+	var background = xmlDoc.getElementsByTagName("background")[id].childNodes[0].nodeValue;
+	var strengths = xmlDoc.getElementsByTagName("strengths")[id].childNodes[0].nodeValue;
+	var weaknesses = xmlDoc.getElementsByTagName("weaknesses")[id].childNodes[0].nodeValue;
+
+	// Print values to table
+	var img = document.createElement("img");
+	img.src = photo;
+	img.width = "164";
+	document.getElementById("photo").appendChild(img);
+
+	document.getElementById("pageheading").innerHTML = "Personnel File - " + employeecode;
+
+	document.getElementById("employeecodebox").innerHTML = employeecode;
+	document.getElementById("accesslevelbox").innerHTML = securityAccessLevel;
+	document.getElementById("namebox").innerHTML = name;
+	document.getElementById("dateofbirthbox").innerHTML = dateOfBirth;
+	document.getElementById("sexbox").innerHTML = sex;
+	document.getElementById("bloodtypebox").innerHTML = bloodType;
+	document.getElementById("heightbox").innerHTML = height;
+	document.getElementById("weightbox").innerHTML = weight;
+	document.getElementById("departmentbox").innerHTML = department;
+	document.getElementById("rankbox").innerHTML = rank;
+
+	document.getElementById("background").innerHTML = background;
+	document.getElementById("strengths").innerHTML = strengths;
+	document.getElementById("weaknesses").innerHTML = weaknesses;
+}
+</script>
+</head>
+
+<body onLoad="loadXMLDoc('data/personnelRegistry.xml')">
+<!--================== LEFT-MENU START ==================-->
+<div id="leftsidebar" class="sidebar">
+	<a href="javascript:void(0)" class="closemenubutton" onclick="closeMenu()">×</a>
+	<b><a href="company_presentation.html">Company Presentation</a></b>
+	<a href="pharmaceutical_research.html">1. Pharmaceutical Research</a>
+	<a href="natural_resources.html">2. Natural Resources</a>
+	<a href="shipping.html">3. Shipping</a>
+	<br>
+	<b><a href="history.html">History</a></b>
+	<br>
+	<b><a href="headquarters.html">Headquarters</a></b>
+	<a href="board_of_directors.html">Board of Directors</a>
+	<a href="internations_suppliers.html">International Suppliers</a>
+	<a href="kijuju_laboratory.html">Kijuju Laboratory</a>
+	<a href="mariehamn_data_lab.html">Mariehamn Data Lab</a>
+	<br>
+	<b><a href="personnel_registry.html">Personnel Registry</a></b>
+</div>
+<!--================== LEFT-MENU END ==================-->
+
+<!--================== HEADER START ==================-->
+<div id="menubuttoncontainer">
+	<button class="openmenubutton" onClick="openMenu()">Sitemap</button>
+</div>
+
+<div id="headercontainer">
+
+	<!-- Headerleft start -->
+	<div id="headerleft">
+		<img id="headerlogo" src="images/logo.gif" alt="Tricell Laboratories">
+	</div>
+	<!-- Headerleft start -->
+
+	<!-- Headermiddle start -->
+	<div id="headermiddle">
+		<table>
+		 <tr>
+		  <td class="socialicon"><a href="http://www.facebook.com"><img src="images/social_fb.gif" alt="Facebook"></a></td>
+		  <td class="socialicon"><a href="http://www.instagram.com"><img src="images/social_insta.gif" alt="Instagram"></a></td>
+		  <td class="socialicon"><a href="http://www.twitter.com"><img src="images/social_twitter.gif" alt="Twitter"></a></td>
+		  <td class="socialicon"><a href="http://www.youtube.com"><img src="images/social_youtube.gif" alt="Youtube"></a></td>
+		  <td class="socialicon"><a href="http://www.pinterest.com"><img src="images/social_pin.gif" alt="Pinterest"></a></td>
+		  <td class="socialicon"><a href="http://www.snapchat.com"><img src="images/social_snap.gif" alt="Snapchat"></a></td>
+		 </tr>
+	 	</table>
+	</div>
+	<!-- Headermiddle end -->
+
+	<!-- Headerright start -->
+	<div id="headerright">
+		<table>
+		 <tr>
+		  <td colspan="2" height="20" align="center" valign="top"><font class="contactheading">TRICELL LABORATORIES</font></td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_phone.gif" alt="Phone"></td>
+		  <td class="contactinfo">+321 (555)-123 456</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_fax.gif" alt="Fax"></td>
+		  <td class="contactinfo">+321 (555)-654 321</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_mail.gif" alt="Email"></td>
+		  <td class="contactinfo">info@tricell.lab</td>
+		 </tr>
+		 <tr>
+		  <td class="contacticon"><img src="images/contact_web.gif" alt="Website"></td>
+		  <td class="contactinfo">www.tricell.lab</td>
+		 </tr>
+		</table>
+	</div>
+	<!-- Headerright end -->
+
+</div>
+<!--================== HEADER END ==================-->
+
+<!--================== MENU START ==================-->
+ <div id="menucontainerback">
+
+	<!-- Menu item 0 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><a href="personnel_registry.html"><img src="images/menu_back.png" alt="Back"></a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 0 end -->
+
+	<!-- Menu item 1 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_company.png" alt="Company Presentation"></td>
+	   <td class="menutext"><a href="company_presentation.html">Company Presentation</a></td>
+	  </tr>
+	 </table>
+
+		 <div class="menudropitem">
+		  <table>
+		   <tr><td class="menudroptext"><a href="pharmaseutical_research.html">1. Pharmaseutical Research</a></td></tr>
+		   <tr><td class="menudroptext"><a href="natural_resources.html">2. Natural Resources</a></td></tr>
+		   <tr><td class="menudroptext"><a href="shipping.html">3. Shipping</a></td></tr>
+		  </table>
+		 </div>
+	</div>
+	<!-- Menu item 1 end -->
+
+	<!-- Menu item 2 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_history.png" alt="History"></td>
+	   <td class="menutext"><a href="history.html">History</a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 2 end -->
+
+	<!-- Menu item 3 start -->
+	<div class="menuitem">
+	<table>
+	 <tr>
+	  <td class="menuicon"><img src="images/menu_board.png" alt="Board of Directors"></td>
+	  <td class="menutext"><a href="headquarters.html">Headquarters</a></td>
+	 </tr>
+	</table>
+
+		 <div class="menudropitem">
+		  <table>
+		   <tr><td class="menudroptext"><a href="board_of_directors.html">Board of Directors</a></td></tr>
+		   <tr><td class="menudroptext"><a href="international_suppliers.html">International Suppliers</a></td></tr>
+		   <tr><td class="menudroptext"><a href="kijuju_laboratory.html">Kijuju Laboratory</a></td></tr>
+		   <tr><td class="menudroptext"><a href="mariehamn_data_lab.html">Mariehamn Data Lab</a></td></tr>
+		  </table>
+		 </div>
+	</div>
+	<!-- Menu item 3 end -->
+
+	<!-- Menu item 4 start -->
+	<div class="menuitem">
+	 <table>
+	  <tr>
+	   <td class="menuicon"><img src="images/menu_personnel.png" alt="Personnel Registry"></td>
+	   <td class="menutext"><a href="personnel_registry.html">Personnel Registry</a></td>
+	  </tr>
+	 </table>
+	</div>
+	<!-- Menu item 4 end -->
+
+</div>
+
+<div style="clear: both;"></div>
+<!--================== MENU END ==================-->
+
+<!--================== INFO START ==================-->
+
+<div class="infodiv">
+
+<h1 id="pageheading"></h1>
+
+	<!-- Content table start -->
+	<table>
+	 <tr>
+	  <td width="166" valign="top">
+
+		<!-- Inner table: photo start -->
+		<table id="photocol">
+		 <tr>
+		  <td id="photobox"><div id="photo"></div></td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td id="employeecode">EMPLOYEE CODE:<br><div id="employeecodebox"></div></td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td id="securitylevel">SECURITY CLEARANCE LEVEL:<br><big><big><big><div id="accesslevelbox"></div></big></big></big></td>
+		 </tr>
+		</table>
+		<!--  Inner table: photo end -->
+
+	  </td>
+	  <td width="135" valign="top">
+
+		<!--  Inner table: variables start -->
+		<table>
+		 <tr>
+		  <td class="variablecol">NAME: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">DATE OF BIRTH: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">SEX: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">BLOODTYPE: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">HEIGHT: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">WEIGHT: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">DEPARTMENT: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="variablecol">RANK: &nbsp;</td>
+		 </tr>
+		 <tr><td class="tablespacer"></td></tr>
+		</table>
+		<!--  Inner table: variables end -->
+
+	  </td>
+	  <td width="245" valign="top">
+
+		<!-- Inner table: values start -->
+		<table>
+		 <tr>
+		  <td class="valuecol"><div id="namebox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="dateofbirthbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="sexbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="bloodtypebox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="heightbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="weightbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="departmentbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		 <tr>
+		  <td class="valuecol"><div id="rankbox"></div></td>
+		 </tr>
+		 <tr><td class="blackline"></td></tr>
+		 <tr><td class="tablespacer"></td></tr>
+		</table>
+		<!--  Inner table: values end -->
+
+	  </td>
+	 </tr>
+	</table>
+	<!-- Content table end -->
+
+</div>
+
+<!--================== INFO END ==================-->
+
+<!--================== BACKGROUND START ==================-->
+<div class="infodiv">
+
+<h1>Background</h1>
+<div id="background"></div>
+
+</div>
+
+<!--================== BACKGROUND END ==================-->
+
+<!--================== STRENGTHS START ==================-->
+
+<div class="infodiv">
+
+<h1>Strengths</h1>
+<div id="strengths"></div>
+
+</div>
+
+<!--================== STRENGTHS END ==================-->
+
+<!--================== WEAKNESSES START ==================-->
+
+<div class="infodiv">
+
+<h1>Weaknesses</h1>
+<div id="weaknesses"></div>
+
+</div>
+
+<!--================== WEAKNESSES END ==================-->
+
+</body>
+
+</html>
